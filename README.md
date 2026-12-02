@@ -10,7 +10,9 @@ x = 3 σ t_b / 4 M_tot   ( = σ / μ^{3/2} for marginally bound collapse ).
 
 ## Interactive explorer
 
-`explorer/index.html` is the **Shell-crossing light explorer**: a self-contained page that runs entirely in the browser. You can draw a perturbation, follow the shells, see where they cross first, and trace the outgoing light ray. A quantum-bounce mode uses the effective loop-quantum-gravity solution. To view it, open the file in any browser, or turn on GitHub Pages: Settings → Pages → Branch `main`, folder `/ (root)`. The page is then at `https://<user>.github.io/<repo>/explorer/`.
+👉 **[Apri l'explorer](https://fabiob95.github.io/first-shell-crossing/)**
+
+`index.html` è la **Shell-crossing light explorer**: una pagina autocontenuta che gira interamente nel browser. Puoi disegnare una perturbazione, seguire le shell, vedere dove si incrociano per la prima volta e tracciare il raggio di luce uscente. Una modalità quantum-bounce usa la soluzione effettiva di loop-quantum-gravity.
 
 ## Main results and where they are computed
 
